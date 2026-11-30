@@ -1,0 +1,17 @@
+manifestVersion: 1
+id: customai-omniroute
+name: OmniRoute
+tagline: Universal AI Gateway
+category: ai
+version: "1.0.0"
+port: 20128
+description: Self-hosted AI gateway for Claude, OpenAI and other providers.
+developer: OmniRoute
+website: https://github.com/cheaper-inference/OmniRoute
+repo: https://github.com/cheaper-inference/OmniRoute
+support: https://github.com/cheaper-inference/OmniRoute/issues
+icon: https://raw.githubusercontent.com/borreevensen/umbrel-apps/master/customai-omniroute/icon.svg
+dependencies: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
